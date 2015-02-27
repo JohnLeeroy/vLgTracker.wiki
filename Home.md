@@ -1,7 +1,8 @@
 Welcome to the vLgTracker wiki!
 
-Todo:
-Server suggestion (poll for servers that have my stats)
+### Todo:
+
+# Server suggestion (poll for servers that have my stats)
  - search pre-fill
 
 User search pre-fill
